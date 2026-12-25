@@ -10,7 +10,7 @@ I'm at the beginning of my coding journey, exploring programming, learning new t
 
 ### 💻 Currently Learning
 - Python
-- C++
+- C
 - Git & GitHub
 - Web Development
 
